@@ -12,8 +12,24 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <title>Projects | Clinton Lau</title>
     <meta name="author" content="Clinton  Lau">
-    <meta name="description" content="Some of the projects that I have worked on">
-    <meta name="keywords" content="jekyll, jekyll-theme, academic-website, portfolio-website">
+    <meta name="description" content="Some of the projects I've worked on">
+    <meta name="keywords" content="Clinton Lau, machine learning, deep learning, natural language processing, speech processing">
+
+    <!-- OpenGraph -->
+    <meta property="og:site_name" content="Clinton Lau">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Clinton Lau | Projects">
+    <meta property="og:url" content="https://clintonlau.github.io/projects/">
+    <meta property="og:description" content="Some of the projects I've worked on">
+    <meta property="og:image" content="https://clintonlau.github.io/assets/img/headshot-2026-800.jpg">
+    <meta property="og:locale" content="en">
+
+    <!-- Twitter card -->
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Projects">
+    <meta name="twitter:description" content="Some of the projects I've worked on">
+    <meta name="twitter:image" content="https://clintonlau.github.io/assets/img/headshot-2026-800.jpg">
+    
 
 
     <!-- Bootstrap & MDB -->
@@ -51,7 +67,7 @@
   </head>
 
   <!-- Body -->
-  <body class="fixed-top-nav ">
+  <body class="fixed-top-nav sticky-bottom-footer">
 
     <!-- Header -->
     <header>
@@ -117,17 +133,16 @@
 
           <header class="post-header">
             <h1 class="post-title">Projects</h1>
-            <p class="post-description">Some of the projects that I have worked on</p>
+            <p class="post-description">Some of the projects I've worked on</p>
           </header>
 
           <article>
             <!-- pages/projects.md -->
 <div class="projects">
 <!-- Display projects without categories --><!-- Generate cards for each project -->
-  <div class="grid">
+  <div class="project-grid">
 <!-- _includes/projects.html -->
-<div class="grid-sizer"></div>
-<div class="grid-item">
+<div class="project-item">
   <a href="https://github.com/clintonlau/TOMT" rel="external nofollow noopener" target="_blank">
       <div class="card hoverable">
 <figure>
@@ -136,15 +151,15 @@
     
 
     <!-- Fallback to the original file -->
-    <img src="/assets/img/recipe-app-pipeline.png" width="auto" height="auto" alt="project thumbnail" onerror="this.onerror=null; $('.responsive-img-srcset').remove();">
+    <img src="/assets/img/recipe-app-pipeline-1200.png" width="auto" height="auto" alt="TOMT (Tip of My Tongue)" onerror="this.onerror=null; $('.responsive-img-srcset').remove();">
 
   </picture>
 
 </figure>
 
         <div class="card-body">
-          <h2 class="card-title text-lowercase">TOMT (Tip of My Tongue)</h2>
-          <p class="card-text">E2E ML project to suggest recipes based on what you feel like having</p>
+          <h2 class="card-title">TOMT (Tip of My Tongue)</h2>
+          <p class="card-text">End-to-end ML project that suggests recipes based on what you feel like having</p>
           <div class="row ml-1 mr-1 p-0">
           </div>
         </div>
@@ -152,8 +167,7 @@
     </a>
 </div>
 <!-- _includes/projects.html -->
-<div class="grid-sizer"></div>
-<div class="grid-item">
+<div class="project-item">
   <a href="https://github.com/clintonlau/dual-encoder-model" rel="external nofollow noopener" target="_blank">
       <div class="card hoverable">
 <figure>
@@ -162,14 +176,14 @@
     
 
     <!-- Fallback to the original file -->
-    <img src="/assets/img/frontiers-model-arch.jpg" width="auto" height="auto" alt="project thumbnail" onerror="this.onerror=null; $('.responsive-img-srcset').remove();">
+    <img src="/assets/img/frontiers-model-arch-1200.jpg" width="auto" height="auto" alt="Virtual Clinical Assistant" onerror="this.onerror=null; $('.responsive-img-srcset').remove();">
 
   </picture>
 
 </figure>
 
         <div class="card-body">
-          <h2 class="card-title text-lowercase">Virtual Clinical Assistant</h2>
+          <h2 class="card-title">Virtual Clinical Assistant</h2>
           <p class="card-text">NLP research on automatic depression assessment using pretrained vector embeddings</p>
           <div class="row ml-1 mr-1 p-0">
           </div>
@@ -187,10 +201,9 @@
       
     </div>
 
-    <!-- Footer -->    
-    <footer class="fixed-bottom">
-      <div class="container mt-0">
-        © Copyright 2023 Clinton  Lau. Powered by <a href="https://jekyllrb.com/" target="_blank" rel="external nofollow noopener">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio" rel="external nofollow noopener" target="_blank">al-folio</a> theme. Hosted by <a href="https://pages.github.com/" target="_blank" rel="external nofollow noopener">GitHub Pages</a>.
+    <!-- Footer -->    <footer class="sticky-bottom mt-5">
+      <div class="container">
+        © Copyright 2026 Clinton  Lau. Powered by <a href="https://jekyllrb.com/" target="_blank" rel="external nofollow noopener">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio" rel="external nofollow noopener" target="_blank">al-folio</a> theme. Hosted by <a href="https://pages.github.com/" target="_blank" rel="external nofollow noopener">GitHub Pages</a>.
 
       </div>
     </footer>
@@ -203,10 +216,7 @@
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.1/dist/js/bootstrap.bundle.min.js" integrity="sha256-fgLAgv7fyCGopR/gBNq2iW3ZKIdqIcyshnUULC4vex8=" crossorigin="anonymous"></script>
   <script src="https://cdn.jsdelivr.net/npm/mdbootstrap@4.20.0/js/mdb.min.js" integrity="sha256-NdbiivsvWt7VYCt6hYNT3h/th9vSTL4EDWeGs5SN3DA=" crossorigin="anonymous"></script>
 
-    <!-- Masonry & imagesLoaded -->
-  <script defer src="https://cdn.jsdelivr.net/npm/masonry-layout@4.2.2/dist/masonry.pkgd.min.js" integrity="sha256-Nn1q/fx0H7SNLZMQ5Hw5JLaTRZp0yILA/FRexe19VdI=" crossorigin="anonymous"></script>
-  <script defer src="https://cdn.jsdelivr.net/npm/imagesloaded@4/imagesloaded.pkgd.min.js"></script>
-  <script defer src="/assets/js/masonry.js" type="text/javascript"></script>
+    
     
   <!-- Medium Zoom JS -->
   <script defer src="https://cdn.jsdelivr.net/npm/medium-zoom@1.0.8/dist/medium-zoom.min.js" integrity="sha256-7PhEpEWEW0XXQ0k6kQrPKwuoIomz8R8IYyuU1Qew4P8=" crossorigin="anonymous"></script>
@@ -224,16 +234,7 @@
   <script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
   <script async src="https://badge.dimensions.ai/badge.js"></script>
 
-    <!-- MathJax -->
-  <script type="text/javascript">
-    window.MathJax = {
-      tex: {
-        tags: 'ams'
-      }
-    };
-  </script>
-  <script defer type="text/javascript" id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@3.2.0/es5/tex-mml-chtml.js"></script>
-  <script defer src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+    
 
     
     

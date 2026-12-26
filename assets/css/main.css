@@ -107,6 +107,12 @@ body.fixed-top-nav {
 
 body.sticky-bottom-footer {
   padding-bottom: 0;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+body.sticky-bottom-footer > .container {
+  flex: 1 0 auto;
 }
 
 .container {
@@ -399,9 +405,9 @@ footer.fixed-bottom a:hover {
 
 footer.sticky-bottom {
   border-top: 1px solid var(--global-divider-color);
-  padding-top: 40px;
-  padding-bottom: 40px;
-  font-size: 0.9rem;
+  padding-top: 24px;
+  padding-bottom: 24px;
+  font-size: 0.8rem;
 }
 
 .cv {
@@ -530,6 +536,33 @@ footer.sticky-bottom {
 .projects .grid-item {
   width: 250px;
   margin-bottom: 10px;
+}
+.projects .project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+.projects .project-item > a,
+.projects .project-item .card {
+  display: block;
+  height: 100%;
+}
+.projects .project-item figure {
+  margin: 0;
+}
+.projects .project-item img {
+  height: 220px;
+  padding: 1rem;
+  object-fit: contain;
+  background-color: #ffffff;
+  border-radius: 4px 4px 0 0;
+}
+.projects .project-item .card-title {
+  font-size: 1.25rem;
+  font-weight: 500;
+}
+.projects .project-item .card-text {
+  color: var(--global-text-color);
 }
 .projects h2.category {
   color: var(--global-divider-color);
