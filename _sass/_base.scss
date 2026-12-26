@@ -350,9 +350,9 @@ footer.fixed-bottom {
 
 footer.sticky-bottom {
   border-top: 1px solid var(--global-divider-color);
-  padding-top: 40px;
-  padding-bottom: 40px;
-  font-size: 0.9rem;
+  padding-top: 24px;
+  padding-bottom: 24px;
+  font-size: 0.8rem;
 }
 
 // CV
@@ -527,6 +527,42 @@ footer.sticky-bottom {
   .grid-item {
     width: 250px;
     margin-bottom: 10px;
+  }
+
+  .project-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 1.5rem;
+  }
+
+  .project-item {
+    > a,
+    .card {
+      display: block;
+      height: 100%;
+    }
+
+    figure {
+      margin: 0;
+    }
+
+    // Diagrams have very different shapes, so fit them in equal frames.
+    img {
+      height: 220px;
+      padding: 1rem;
+      object-fit: contain;
+      background-color: $white-color;
+      border-radius: 4px 4px 0 0;
+    }
+
+    .card-title {
+      font-size: 1.25rem;
+      font-weight: 500;
+    }
+
+    .card-text {
+      color: var(--global-text-color);
+    }
   }
 
   h2.category {

@@ -2,7 +2,7 @@
 layout: page
 title: Projects
 permalink: /projects/
-description: Some of the projects that I have worked on
+description: Some of the projects I've worked on
 nav: true
 nav_order: 2
 display_categories: false
@@ -27,7 +27,7 @@ horizontal: false
     </div>
   </div>
   {%- else -%}
-  <div class="grid">
+  <div class="project-grid">
     {%- for project in sorted_projects -%}
       {% include projects.html %}
     {%- endfor %}
@@ -48,7 +48,7 @@ horizontal: false
     </div>
   </div>
   {%- else -%}
-  <div class="grid">
+  <div class="project-grid">
     {%- for project in sorted_projects -%}
       {% include projects.html %}
     {%- endfor %}

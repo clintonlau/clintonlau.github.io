@@ -29,12 +29,12 @@
 - title: Skills
   type: map
   contents:
-    - name: Programming Language
-      value: Python, Matlab, Java
+    - name: Programming Languages
+      value: Python, MATLAB, Java
     - name: Data Science
       value: NumPy, Pandas, SQL, SciPy, Matplotlib, Seaborn, Jupyter
     - name: Machine Learning
-      value: PyTorch, Scikit-Learn, HuggingFace, TensorFlow, Keras
+      value: PyTorch, scikit-learn, Hugging Face, TensorFlow, Keras
     - name: Other
       value: GitHub, Linux, Unix, Bash, Docker
     
@@ -58,11 +58,11 @@
 
     - title: Radio Hardware Development Intern
       institution: Ericsson, Ottawa, Canada
-      year: May 2018 - Aug 2019
+      year: May 2018 – Aug 2019
 
     - title: Cash and Derivatives Summer Assistant
-      institution: Hong Kong Exchange and Clearing Limited, Hong Kong SAR, China
-      year: June 2017 - July 2017
+      institution: Hong Kong Exchanges and Clearing Limited, Hong Kong SAR, China
+      year: Jun 2017 – Jul 2017
 
     # - title: Visiting Professor
     #   institution: California Institute of Technology, Pasadena, California, US

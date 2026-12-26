@@ -8,12 +8,12 @@ middle_name:
 last_name: Lau
 email: lau.clinton@gmail.com
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  A simple, whitespace theme for academics. Based on [*folio](https://github.com/bogoli/-folio) design.
+  Clinton Lau's personal website: research in deep learning, NLP and speech for healthcare, plus publications and projects.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
 #   Photos from <a href="https://unsplash.com" target="_blank">Unsplash</a>.
-keywords: jekyll, jekyll-theme, academic-website, portfolio-website  # add your own keywords or leave empty
+keywords: Clinton Lau, machine learning, deep learning, natural language processing, speech processing
 
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: ⚛️  # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
@@ -52,7 +52,7 @@ rss_icon: false
 # -----------------------------------------------------------------------------
 
 navbar_fixed: true
-footer_fixed: true
+footer_fixed: false
 
 # Dimensions
 max_width: 800px
@@ -63,9 +63,9 @@ max_width: 800px
 # Open Graph & Schema.org
 # -----------------------------------------------------------------------------
 # Display links to the page with a preview object on social media.
-serve_og_meta: false # Include Open Graph meta tags in the HTML head
+serve_og_meta: true # Include Open Graph meta tags in the HTML head
 serve_schema_org: false # Include Schema.org in the HTML head
-og_image: # The site-wide (default for all links) Open Graph preview image
+og_image: https://clintonlau.github.io/assets/img/headshot-800.jpg # The site-wide (default for all links) Open Graph preview image
 
 # -----------------------------------------------------------------------------
 # Social integration
@@ -152,7 +152,7 @@ giscus:
   lang: en
 
 # Disqus comments (DEPRECATED)
-disqus_shortname: al-folio # put your disqus shortname
+disqus_shortname: # put your disqus shortname
 # https://help.disqus.com/en/articles/1717111-what-s-a-shortname
 
 # External sources.
@@ -170,15 +170,15 @@ collections:
   news:
     defaults:
       layout: post
-    output: true
+    output: false # items are only shown inline on the about page
     permalink: /news/:path/
   projects:
-    output: true
+    output: false # cards link straight to GitHub; set to true to publish per-project pages
     permalink: /projects/:path/
 
 announcements:
   enabled: true
-  scrollable: true # adds a vertical scroll bar if there are more than 3 news items
+  scrollable: false # adds a vertical scroll bar if there are more than 3 news items
   limit: 5 # leave blank to include all the news in the `_news` folder
 
 latest_posts:
@@ -210,6 +210,37 @@ exclude:
   - Gemfile
   - Gemfile.lock
   - vendor
+  # repo files that should not be published
+  - CONTRIBUTING.md
+  - Dockerfile
+  - LICENSE
+  - README.md
+  - docker-compose.yml
+  - docker-local.yml
+  # al-folio demo content (remove an entry to start using that feature)
+  - _posts
+  - blog
+  - _pages/dropdown.md
+  - _pages/repositories.md
+  - _pages/teaching.md
+  - assets/audio
+  - assets/bibliography
+  - assets/html
+  - assets/json
+  - assets/pdf/example_pdf.pdf
+  - assets/plotly
+  - assets/video
+  - assets/js/distillpub
+  - assets/img/[0-9]*.jpg
+  - assets/img/*-screenshot.png
+  - assets/img/al-folio-preview.png
+  - assets/img/pagespeed.svg
+  - assets/img/prof_pic.jpg
+  - assets/img/publication_preview
+  # full-size originals; the site uses the resized copies
+  - assets/img/headshot.jpg
+  - assets/img/recipe-app-pipeline.png
+  - assets/img/frontiers-model-arch.jpg
 keep_files:
   - CNAME
   - .nojekyll
@@ -270,8 +301,8 @@ display_tags: ['formatting', 'images', 'links', 'math', 'code'] # these tags wil
 
 scholar:
 
-  last_name: [Einstein]
-  first_name: [Albert, A.]
+  last_name: [Lau]
+  first_name: [Clinton, C.]
 
   style: apa
   locale: en
@@ -354,8 +385,8 @@ enable_google_analytics:    false  # enables google analytics
 enable_panelbear_analytics: false  # enables panelbear analytics
 enable_google_verification: false  # enables google site verification
 enable_bing_verification:   false  # enables bing site verification
-enable_masonry:             true   # enables automatic project cards arrangement
-enable_math:                true   # enables math typesetting (uses MathJax)
+enable_masonry:             false  # enables automatic project cards arrangement
+enable_math:                false  # enables math typesetting (uses MathJax)
 enable_tooltips:            false  # enables automatic tooltip links generated
                                    # for each section titles on pages and posts
 enable_darkmode:            true   # enables switching between light/dark modes

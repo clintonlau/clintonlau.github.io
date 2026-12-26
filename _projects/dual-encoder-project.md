@@ -2,7 +2,7 @@
 layout: page
 title: Virtual Clinical Assistant
 description: NLP research on automatic depression assessment using pretrained vector embeddings
-img: assets/img/frontiers-model-arch.jpg
+img: assets/img/frontiers-model-arch-1200.jpg
 redirect: https://github.com/clintonlau/dual-encoder-model
 importance: 1
 category: work

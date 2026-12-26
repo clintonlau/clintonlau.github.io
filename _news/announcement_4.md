@@ -1,9 +1,9 @@
 ---
 layout: post
-title: Master defence
+title: Master's defence
 date: 2023-04-20 07:59:00-0400
 inline: true
 related_posts: false
 ---
 
-Successfully defended MASc thesis!
+Successfully defended my MASc thesis!

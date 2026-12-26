@@ -1,8 +1,8 @@
 ---
 layout: page
 title: TOMT (Tip of My Tongue)
-description: E2E ML project to suggest recipes based on what you feel like having
-img: assets/img/recipe-app-pipeline.png
+description: End-to-end ML project that suggests recipes based on what you feel like having
+img: assets/img/recipe-app-pipeline-1200.png
 redirect: https://github.com/clintonlau/TOMT
 importance: 1
 category: work

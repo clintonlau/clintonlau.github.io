@@ -6,4 +6,4 @@ inline: true
 related_posts: false
 ---
 
-Presented paper and facilitated Q&A session at Asilomar conference
+Presented our paper and led a Q&A session at the Asilomar conference

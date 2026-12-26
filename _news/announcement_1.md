@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Enrolled into [MASc Program with a Field of Study in Artificial Intelligence](https://www.ece.queensu.ca/graduate/masc/field-of-study-in-ai.html) at Queen's University
+Enrolled in the [MASc Program with a Field of Study in Artificial Intelligence](https://www.ece.queensu.ca/graduate/masc/field-of-study-in-ai.html) at Queen's University

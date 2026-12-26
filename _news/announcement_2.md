@@ -6,4 +6,4 @@ inline: true
 related_posts: false
 ---
 
-[Conference paper](https://ieeexplore.ieee.org/document/9723273) accepted at [Asilomar Conference of Signal and Systems](https://www.asilomarssc.org) :sparkles: 
+[Conference paper](https://ieeexplore.ieee.org/document/9723273) accepted at [Asilomar Conference on Signals, Systems, and Computers](https://www.asilomarssc.org) ✨ 
