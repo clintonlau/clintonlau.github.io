@@ -17,7 +17,9 @@ selected_papers: false # includes a list of papers marked as "selected={true}"
 social: false  # includes social icons at the bottom of the page
 ---
 
-Hey! I'm Clinton 👋 I graduated with a Master of Applied Science (MASc) in electrical & computer engineering from [Ingenuity Labs](https://ingenuitylabs.queensu.ca) at [Queen's University](https://www.queensu.ca) in 2023, co-supervised by Geoffrey Wai-Yip Chan and [Xiaodan Zhu](http://www.xiaodanzhu.com). I was also honoured to receive the [Vector Scholarship in Artificial Intelligence](https://vectorinstitute.ai/programs/scholarship/).
+Hey! I'm Clinton 👋 I'm a data engineer at MDA Space in Montreal, where I've worked since 2024.
+
+I graduated with a Master of Applied Science (MASc) in electrical & computer engineering from [Ingenuity Labs](https://ingenuitylabs.queensu.ca) at [Queen's University](https://www.queensu.ca) in 2023, co-supervised by Geoffrey Wai-Yip Chan and [Xiaodan Zhu](http://www.xiaodanzhu.com). I was also honoured to receive the [Vector Scholarship in Artificial Intelligence](https://vectorinstitute.ai/programs/scholarship/).
 
 My thesis applied deep learning and NLP to help clinicians triage patients to the most appropriate treatment. It gave me hands-on experience analyzing voice-to-text transcripts and modelling multi-modal signals (natural language, speech, vision) with recurrent neural networks and Transformer-based models. The work led to two papers, which you can find on my [publications page]({{ '/publications/' | relative_url }}).
 

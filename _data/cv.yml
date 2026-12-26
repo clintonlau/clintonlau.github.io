@@ -41,6 +41,10 @@
 - title: Experience
   type: time_table
   contents:
+    - title: Data Engineer
+      institution: MDA Space, Montreal, Canada
+      year: 2024 – Present
+
     - title: Graduate Teaching Assistant
       institution: Queen's University, Kingston, Canada
       year: Winter 2022
