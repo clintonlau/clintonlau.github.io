@@ -6,7 +6,7 @@ permalink: /
 
 profile:
   align: right
-  image: headshot-800.jpg
+  image: headshot-2026-800.jpg
   image_circular: false # crops the image to make it circular
   # address: >
 
